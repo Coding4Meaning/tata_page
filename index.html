@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tata Industrial Machinery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <div class="logo">Tata<span>Machinery</span></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="listings.html">Listings</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container hero-content">
+                <div class="hero-title">
+                    <h1>Advanced Industrial Machinery for Modern Manufacturing</h1>
+                </div>
+                <p>Explore a curated catalog of high-performance machinery engineered to keep your operations running smoothly, safely, and efficiently.</p>
+                <div class="hero-actions">
+                    <a class="btn primary" href="listings.html">Explore Listings</a>
+                    <a class="btn secondary" href="#about">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-figure">
+                <img src="assets/hero-industrial.jpg" alt="Engineer inspecting industrial pumps with digital tablet">
+            </div>
+        </section>
+
+        <section id="about" class="section about">
+            <div class="container about-grid">
+                <div class="about-intro">
+                    <h2>About Tata Machinery</h2>
+                    <p>Tata Machinery supplies dependable industrial equipment that powers manufacturing leaders across the globe. From precision CNC systems to heavy-duty loaders, we deliver machines backed by comprehensive service and support.</p>
+                    <p>Our team combines decades of engineering expertise with a commitment to sustainable operations. We partner closely with clients to understand their production goals and provide solutions that boost productivity, reduce downtime, and improve safety.</p>
+                </div>
+                <div class="about-highlights">
+                    <article>
+                        <h3>Industry Expertise</h3>
+                        <p>Serving automotive, aerospace, energy, and construction sectors with tailored machinery solutions.</p>
+                    </article>
+                    <article>
+                        <h3>Lifecycle Support</h3>
+                        <p>Comprehensive installation, maintenance, and training to maximize the lifespan of every machine.</p>
+                    </article>
+                    <article>
+                        <h3>Global Reach</h3>
+                        <p>Strategic partnerships and logistics network ensure fast delivery and responsive on-site support worldwide.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section featured-listings">
+            <div class="container">
+                <header class="section-header">
+                    <h2>Featured Machinery</h2>
+                    <a class="link" href="listings.html">View all listings</a>
+                </header>
+                <div class="card-grid">
+                    <article class="card">
+                        <div class="card-tag">New</div>
+                        <h3>CNC Milling Center MX-450</h3>
+                        <p>High-speed, 5-axis milling center delivering micron-level precision for complex components.</p>
+                        <ul>
+                            <li>Spindle speed up to 15,000 RPM</li>
+                            <li>Automated tool changer with 60 slots</li>
+                            <li>Integrated smart diagnostics</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <div class="card-tag">Popular</div>
+                        <h3>Hydraulic Press HDP-2000</h3>
+                        <p>Heavy-duty press designed for metal forming, stamping, and high-volume production lines.</p>
+                        <ul>
+                            <li>2000-ton pressing force</li>
+                            <li>Programmable load profiles</li>
+                            <li>Safety-certified controls</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <div class="card-tag">Limited</div>
+                        <h3>Industrial Robot Arm IR-7X</h3>
+                        <p>Next-generation robotic arm with AI-assisted motion planning for flexible manufacturing.</p>
+                        <ul>
+                            <li>Payload capacity 350 kg</li>
+                            <li>Reach up to 3.5 meters</li>
+                            <li>Compatible with major PLC systems</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <div class="container contact-grid">
+                <div class="contact-copy">
+                    <h2>Ready to Transform Your Operations?</h2>
+                    <p>Connect with our specialists to receive a custom consultation and explore financing options.</p>
+                </div>
+                <form class="contact-form">
+                    <label>
+                        Name
+                        <input type="text" placeholder="Full name">
+                    </label>
+                    <label>
+                        Company
+                        <input type="text" placeholder="Company name">
+                    </label>
+                    <label>
+                        Email
+                        <input type="email" placeholder="email@company.com">
+                    </label>
+                    <label>
+                        What can we help with?
+                        <textarea rows="3" placeholder="Describe your project or machinery needs"></textarea>
+                    </label>
+                    <button class="btn primary" type="submit">Submit Inquiry</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> Tata Machinery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const yearSpan = document.getElementById('year');
+        yearSpan.textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
+
